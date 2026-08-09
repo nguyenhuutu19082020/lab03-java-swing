@@ -1,0 +1,11 @@
+# Bỏ qua thư mục build của Maven
+target/
+
+# Bỏ qua cấu hình IDE
+.idea/
+.vscode/
+*.iml
+*.class
+
+# Bỏ qua tệp nhật ký
+*.log
